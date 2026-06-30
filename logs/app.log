@@ -1,0 +1,34 @@
+
+2026-06-25 13:52:12,070 - INFO - etudiant ajouter
+2026-06-29 11:34:56,781 - DEBUG - la fonction a bien ete executer
+2026-06-29 11:34:56,827 - INFO - message d'information
+2026-06-29 11:34:56,828 - WARNING - attention il y a un probleme
+2026-06-29 11:34:56,829 - ERROR - une erreur est survenue
+2026-06-29 11:34:56,829 - CRITICAL - une erreur critique est survenue
+2026-06-29 11:35:37,097 - INFO - user ajouter
+2026-06-29 11:36:45,881 - DEBUG - la fonction a bien ete executer
+2026-06-29 11:36:45,881 - INFO - message d'information
+2026-06-29 11:36:45,881 - WARNING - attention il y a un probleme
+2026-06-29 11:36:45,881 - ERROR - une erreur est survenue
+2026-06-29 11:36:45,881 - CRITICAL - une erreur critique est survenue
+2026-06-29 11:47:19,207 - INFO -  connection de efefef admin
+2026-06-29 11:56:55,268 - DEBUG - la fonction a bien ete executer
+2026-06-29 11:56:55,268 - INFO - message d'information
+2026-06-29 11:56:55,268 - WARNING - attention il y a un probleme
+2026-06-29 11:56:55,268 - ERROR - une erreur est survenue
+2026-06-29 11:56:55,268 - CRITICAL - une erreur critique est survenue
+2026-06-29 11:57:14,779 - INFO - user ajouter
+2026-06-29 12:00:42,349 - DEBUG - la fonction a bien ete executer
+2026-06-29 12:00:42,349 - INFO - message d'information
+2026-06-29 12:00:42,349 - WARNING - attention il y a un probleme
+2026-06-29 12:00:42,349 - ERROR - une erreur est survenue
+2026-06-29 12:00:42,349 - CRITICAL - une erreur critique est survenue
+2026-06-29 12:00:49,166 - DEBUG - la fonction a bien ete executer
+2026-06-29 12:00:49,166 - INFO - message d'information
+2026-06-29 12:00:49,166 - WARNING - attention il y a un probleme
+2026-06-29 12:00:49,166 - ERROR - une erreur est survenue
+2026-06-29 12:00:49,166 - CRITICAL - une erreur critique est survenue
+2026-06-29 12:30:08,156 - INFO - note ajouter
+2026-06-29 12:39:17,233 - INFO - exhec
+2026-06-29 15:12:03,487 - ERROR - Échec de l'ajout : Note 32.0 invalide pour l'étudiant 1
+2026-06-29 15:19:43,586 - ERROR - Échec de l'ajout : Note 43.0 invalide pour l'étudiant 2
